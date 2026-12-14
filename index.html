@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Basemap tester</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@5.24.0/dist/maplibre-gl.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside>
+    <h1>Basemap tester</h1>
+    <nav id="list"></nav>
+  </aside>
+  <main>
+    <header>
+      <div class="row">
+        <strong id="title"></strong>
+        <select id="variant" aria-label="Style"></select>
+        <a id="docs" target="_blank" rel="noopener">Terms and docs</a>
+      </div>
+      <div id="terms"></div>
+      <div class="row">
+        <button data-at="11/60.1699/24.9384">Helsinki</button>
+        <button data-at="10/60.45/22.27">Turku</button>
+        <button data-at="10/66.50/25.73">Rovaniemi</button>
+        <button data-at="3/48/10">Europe</button>
+        <span id="zoom"></span>
+        <span id="counts"></span>
+      </div>
+      <div id="keybox" hidden>
+        <div><a id="keylink" target="_blank" rel="noopener"></a> <span id="how"></span></div>
+        <form id="keyform" class="row">
+          <input id="keyinput" type="password" autocomplete="off" aria-label="API key">
+          <button type="submit">Save and reload</button>
+          <button type="button" id="remove">Remove key</button>
+        </form>
+        <div class="note">The key stays in this browser (local storage) and is sent only to this provider.</div>
+      </div>
+      <ul id="errors"></ul>
+    </header>
+    <div id="mapwrap">
+      <div id="map"></div>
+      <div id="missing" hidden>Enter an API key above to load this map.</div>
+    </div>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/maplibre-gl@5.24.0/dist/maplibre-gl.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@maplibre/maplibre-gl-leaflet@0.1.4/leaflet-maplibre-gl.js"></script>
+  <script src="providers.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
