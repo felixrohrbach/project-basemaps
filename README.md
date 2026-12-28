@@ -1,75 +1,207 @@
-# Basemap tester
+# Basemap index
 
-An inventory of free and free-tier basemaps (global, Finland, Helsinki) for use in projects, with a small page to try each one.
-
-**Demo: https://felixrohrbach.github.io/project-basemaps/**
+An index of free and free-tier basemaps (global, Finland, Helsinki) for use in projects.
+Every style that works without an API key has a map snippet. All snippets show the same place, central Helsinki at zoom 13.
+Click a snippet to open that style in the [live demo](https://felixrohrbach.github.io/project-basemaps/).
 
 Aerial and satellite layers are left out on purpose.
 
 For a free start, use OpenFreeMap globally, National Land Survey tiles for Finland,
 and HSL or City of Helsinki maps for Helsinki.
 
-## Run it locally
+**No key needed:** [Global](#global) · [Finland](#finland) · [Helsinki](#helsinki)  
+**Free key needed:** [Services that need a key](#services-that-need-a-key)
 
-```
-python -m http.server 8000
-```
+## Global
 
-or, with Node:
+### OpenFreeMap
 
-```
-npx http-server -p 8000
-```
+No request limits, commercial use allowed, no SLA. [Terms and docs](https://openfreemap.org/)
 
-Then open http://localhost:8000. Do not open `index.html` as a file: some providers refuse requests without a Referer.
-The page also works on any static host, such as GitHub Pages.
+<table>
+<tr>
+<td align="center"><a href="https://felixrohrbach.github.io/project-basemaps/#p=openfreemap&amp;v=0&amp;at=13/60.1699/24.9384"><img src="previews/openfreemap-liberty.webp" width="270" alt="OpenFreeMap, Liberty style, central Helsinki"></a><br>Liberty</td>
+<td align="center"><a href="https://felixrohrbach.github.io/project-basemaps/#p=openfreemap&amp;v=1&amp;at=13/60.1699/24.9384"><img src="previews/openfreemap-bright.webp" width="270" alt="OpenFreeMap, Bright style, central Helsinki"></a><br>Bright</td>
+<td align="center"><a href="https://felixrohrbach.github.io/project-basemaps/#p=openfreemap&amp;v=2&amp;at=13/60.1699/24.9384"><img src="previews/openfreemap-positron.webp" width="270" alt="OpenFreeMap, Positron style, central Helsinki"></a><br>Positron</td>
+</tr>
+<tr>
+<td align="center"><a href="https://felixrohrbach.github.io/project-basemaps/#p=openfreemap&amp;v=3&amp;at=13/60.1699/24.9384"><img src="previews/openfreemap-dark.webp" width="270" alt="OpenFreeMap, Dark style, central Helsinki"></a><br>Dark</td>
+<td align="center"><a href="https://felixrohrbach.github.io/project-basemaps/#p=openfreemap&amp;v=4&amp;at=13/60.1699/24.9384"><img src="previews/openfreemap-fiord.webp" width="270" alt="OpenFreeMap, Fiord style, central Helsinki"></a><br>Fiord</td>
+</tr>
+</table>
 
-## API keys
+<sub>OpenFreeMap &copy; OpenMapTiles &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors</sub>
+
+### VersaTiles
+
+Free public demo server without guarantees. [Terms and docs](https://docs.versatiles.org/guides/use_tiles_versatiles_org.html)
+
+<table>
+<tr>
+<td align="center"><a href="https://felixrohrbach.github.io/project-basemaps/#p=versatiles&amp;v=0&amp;at=13/60.1699/24.9384"><img src="previews/versatiles-colorful.webp" width="270" alt="VersaTiles, Colorful style, central Helsinki"></a><br>Colorful</td>
+</tr>
+</table>
+
+<sub>&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors</sub>
+
+### Maptoolkit
+
+Free for non-commercial and small business use. Logo and credit required. No print. [Terms and docs](https://www.maptoolkit.org/)
+
+<table>
+<tr>
+<td align="center"><a href="https://felixrohrbach.github.io/project-basemaps/#p=maptoolkit&amp;v=0&amp;at=13/60.1699/24.9384"><img src="previews/maptoolkit-winter.webp" width="270" alt="Maptoolkit, Winter style, central Helsinki"></a><br>Winter</td>
+<td align="center"><a href="https://felixrohrbach.github.io/project-basemaps/#p=maptoolkit&amp;v=1&amp;at=13/60.1699/24.9384"><img src="previews/maptoolkit-summer.webp" width="270" alt="Maptoolkit, Summer style, central Helsinki"></a><br>Summer</td>
+<td align="center"><a href="https://felixrohrbach.github.io/project-basemaps/#p=maptoolkit&amp;v=2&amp;at=13/60.1699/24.9384"><img src="previews/maptoolkit-light.webp" width="270" alt="Maptoolkit, Light style, central Helsinki"></a><br>Light</td>
+</tr>
+<tr>
+<td align="center"><a href="https://felixrohrbach.github.io/project-basemaps/#p=maptoolkit&amp;v=3&amp;at=13/60.1699/24.9384"><img src="previews/maptoolkit-hiking.webp" width="270" alt="Maptoolkit, Hiking style, central Helsinki"></a><br>Hiking</td>
+<td align="center"><a href="https://felixrohrbach.github.io/project-basemaps/#p=maptoolkit&amp;v=4&amp;at=13/60.1699/24.9384"><img src="previews/maptoolkit-cycling.webp" width="270" alt="Maptoolkit, Cycling style, central Helsinki"></a><br>Cycling</td>
+<td align="center"><a href="https://felixrohrbach.github.io/project-basemaps/#p=maptoolkit&amp;v=5&amp;at=13/60.1699/24.9384"><img src="previews/maptoolkit-dark.webp" width="270" alt="Maptoolkit, Dark style, central Helsinki"></a><br>Dark</td>
+</tr>
+<tr>
+<td align="center"><a href="https://felixrohrbach.github.io/project-basemaps/#p=maptoolkit&amp;v=6&amp;at=13/60.1699/24.9384"><img src="previews/maptoolkit-street.webp" width="270" alt="Maptoolkit, Street style, central Helsinki"></a><br>Street</td>
+</tr>
+</table>
+
+<sub>&copy; <a href="https://www.maptoolkit.org/">Maptoolkit</a> &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors</sub>
+
+### CyclOSM
+
+Donation funded. Check the usage policy before real use. [Terms and docs](https://www.cyclosm.org/)
+
+<table>
+<tr>
+<td align="center"><a href="https://felixrohrbach.github.io/project-basemaps/#p=cyclosm&amp;v=0&amp;at=13/60.1699/24.9384"><img src="previews/cyclosm-cyclosm.webp" width="270" alt="CyclOSM, CyclOSM style, central Helsinki"></a><br>CyclOSM</td>
+</tr>
+</table>
+
+<sub>CyclOSM &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors</sub>
+
+### OpenTopoMap
+
+Free. Check the usage notes. [Terms and docs](https://opentopomap.org/about#faq)
+
+<table>
+<tr>
+<td align="center"><a href="https://felixrohrbach.github.io/project-basemaps/#p=opentopomap&amp;v=0&amp;at=13/60.1699/24.9384"><img src="previews/opentopomap-topographic.webp" width="270" alt="OpenTopoMap, Topographic style, central Helsinki"></a><br>Topographic</td>
+</tr>
+</table>
+
+<sub>&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, SRTM | &copy; OpenTopoMap (CC-BY-SA)</sub>
+
+### OSM standard tiles
+
+Light use only. Needs a Referer (serve the page over http). No bulk or offline use. [Terms and docs](https://operations.osmfoundation.org/policies/tiles/)
+
+<table>
+<tr>
+<td align="center"><a href="https://felixrohrbach.github.io/project-basemaps/#p=osm&amp;v=0&amp;at=13/60.1699/24.9384"><img src="previews/osm-standard.webp" width="270" alt="OSM standard tiles, Standard style, central Helsinki"></a><br>Standard</td>
+</tr>
+</table>
+
+<sub>&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors</sub>
+
+## Finland
+
+### Kapsi map tiles
+
+No key. Credit the National Land Survey, dataset and date. No availability guarantee. [Terms and docs](https://kartat.kapsi.fi/)
+
+<table>
+<tr>
+<td align="center"><a href="https://felixrohrbach.github.io/project-basemaps/#p=kapsi&amp;v=0&amp;at=13/60.1699/24.9384"><img src="previews/kapsi-basic-map.webp" width="270" alt="Kapsi map tiles, Basic map style, central Helsinki"></a><br>Basic map</td>
+<td align="center"><a href="https://felixrohrbach.github.io/project-basemaps/#p=kapsi&amp;v=1&amp;at=13/60.1699/24.9384"><img src="previews/kapsi-background-map.webp" width="270" alt="Kapsi map tiles, Background map (zoom 8 and closer) style, central Helsinki"></a><br>Background map (zoom 8 and closer)</td>
+</tr>
+</table>
+
+<sub>&copy; National Land Survey of Finland (CC BY 4.0), served by Kapsi</sub>
+
+### MapAnt
+
+Free with attribution. Laser data from 2008 to 2016. [Terms and docs](https://www.mapant.fi/about.php)
+
+<table>
+<tr>
+<td align="center"><a href="https://felixrohrbach.github.io/project-basemaps/#p=mapant&amp;v=0&amp;at=13/60.1699/24.9384"><img src="previews/mapant-orienteering-map.webp" width="270" alt="MapAnt, Orienteering map style, central Helsinki"></a><br>Orienteering map</td>
+</tr>
+</table>
+
+<sub><a href="https://www.mapant.fi/">MapAnt</a>, data &copy; National Land Survey of Finland</sub>
+
+### Traficom nautical charts
+
+CC BY 4.0. Not for navigation. [Terms and docs](https://www.traficom.fi/en/transport-system/geoinformationsmaterial/interfaces)
+
+<table>
+<tr>
+<td align="center"><a href="https://felixrohrbach.github.io/project-basemaps/#p=traficom&amp;v=0&amp;at=13/60.1699/24.9384"><img src="previews/traficom-nautical-chart-series.webp" width="270" alt="Traficom nautical charts, Nautical chart series style, central Helsinki"></a><br>Nautical chart series</td>
+</tr>
+</table>
+
+<sub>Source: Traficom (CC BY 4.0). Not for navigation.</sub>
+
+## Helsinki
+
+### City of Helsinki guide maps
+
+CC BY 4.0, no key. [Terms and docs](https://www.hel.fi/en/decision-making/information-on-helsinki/maps-and-geospatial-data/make-better-use-of-geospatial-data/open-geographic-data)
+
+<table>
+<tr>
+<td align="center"><a href="https://felixrohrbach.github.io/project-basemaps/#p=helsinki&amp;v=0&amp;at=13/60.1699/24.9384"><img src="previews/helsinki-metropolitan-area.webp" width="270" alt="City of Helsinki guide maps, Metropolitan area style, central Helsinki"></a><br>Metropolitan area</td>
+<td align="center"><a href="https://felixrohrbach.github.io/project-basemaps/#p=helsinki&amp;v=1&amp;at=13/60.1699/24.9384"><img src="previews/helsinki-metropolitan-grayscale.webp" width="270" alt="City of Helsinki guide maps, Metropolitan, grayscale style, central Helsinki"></a><br>Metropolitan, grayscale</td>
+<td align="center"><a href="https://felixrohrbach.github.io/project-basemaps/#p=helsinki&amp;v=2&amp;at=13/60.1699/24.9384"><img src="previews/helsinki-helsinki.webp" width="270" alt="City of Helsinki guide maps, Helsinki style, central Helsinki"></a><br>Helsinki</td>
+</tr>
+<tr>
+<td align="center"><a href="https://felixrohrbach.github.io/project-basemaps/#p=helsinki&amp;v=3&amp;at=13/60.1699/24.9384"><img src="previews/helsinki-helsinki-grayscale.webp" width="270" alt="City of Helsinki guide maps, Helsinki, grayscale style, central Helsinki"></a><br>Helsinki, grayscale</td>
+</tr>
+</table>
+
+<sub>Data and maps &copy; City of Helsinki (CC BY 4.0)</sub>
+
+## Services that need a key
+
+These have no snippet yet, because their maps only load with a key. "See the styles" opens the provider's own page.
+
+| Service | Area | Styles | Free use | Look | Key |
+|---|---|---|---|---|---|
+| [ArcGIS Location Platform](https://location.arcgis.com/pricing/) | Global | Navigation, Outdoor, Streets, OSM standard | 2 million basemap tiles or 1,000 sessions a month. | [See the styles](https://developers.arcgis.com/rest/basemap-styles/) | [Get one](https://location.arcgis.com/) |
+| [CARTO](https://github.com/cartodb/basemap-styles) | Global | Voyager, Positron, Dark Matter | 5 million tiles a month non-commercial, 1 million commercial. | [See the styles](https://carto.com/basemaps) | [Get one](https://carto.com/basemaps/apikey/) |
+| [Mapbox](https://www.mapbox.com/pricing) | Global | streets-v12, outdoors-v12, light-v11, dark-v11 | 750,000 raster tiles a month. | [See the styles](https://www.mapbox.com/maps) | [Get one](https://account.mapbox.com/access-tokens/) |
+| [Stadia Maps](https://stadiamaps.com/pricing) | Global | alidade_smooth, alidade_smooth_dark, outdoors, osm_bright | 200,000 credits a month, non-commercial only. | [See the styles](https://docs.stadiamaps.com/themes/) | [Get one](https://client.stadiamaps.com/) |
+| [Thunderforest](https://www.thunderforest.com/pricing/) | Global | OpenCycleMap, Outdoors, Landscape, Transport, Atlas | 150,000 tiles a month. | [See the styles](https://www.thunderforest.com/maps/) | [Get one](https://manage.thunderforest.com/) |
+| [Geoapify](https://www.geoapify.com/free-maps-api/) | Global | osm-bright, positron, dark-matter, osm-carto | 3,000 credits a day. Commercial use allowed with attribution. | [See the styles](https://apidocs.geoapify.com/docs/maps/map-tiles/) | [Get one](https://myprojects.geoapify.com/) |
+| [MapTiler](https://www.maptiler.com/cloud/pricing/) | Global | streets-v2, outdoor-v2, topo-v2, winter-v2 | 5,000 sessions and 100,000 requests a month, non-commercial. Logo required. | [See the styles](https://www.maptiler.com/maps/) | [Get one](https://cloud.maptiler.com/account/keys/) |
+| [Jawg](https://www.jawg.io/en/pricing/) | Global | Streets, Terrain, Sunny, Dark | 25,000 map views a month, non-commercial. | [See the styles](https://www.jawg.io/en/maps/) | [Get one](https://www.jawg.io/lab/) |
+| [Tracestrack](https://www.tracestrack.com/) | Global | Topo | 100,000 credits, non-commercial, raster only. | [See the styles](https://www.tracestrack.com/en/maps/) | [Get one](https://console.tracestrack.com/) |
+| [Protomaps API](https://protomaps.com/api) | Global | light, dark, grayscale | Free for non-commercial use (soft limit about 1 million tiles a month). | [See the styles](https://docs.protomaps.com/basemaps/flavors) | [Get one](https://protomaps.com/api) |
+| [Google Maps Platform](https://developers.google.com/maps/documentation/tile/overview) | Global | Roadmap | 100,000 2D tiles a month. Needs a billing account. | [See the styles](https://developers.google.com/maps/documentation/tile/roadmap) | [Get one](https://console.cloud.google.com/google/maps-apis/credentials) |
+| [National Land Survey (WMTS)](https://www.maanmittauslaitos.fi/en/maps-and-spatial-data/datasets-and-interfaces/map-interface-services/map-image-service-wms-wmts-1) | Finland | Topographic, Background, Plain | Free key. Meant for testing and small-scale use. | [See the styles](https://asiointi.maanmittauslaitos.fi/karttapaikka/?lang=en) | [Get one](https://www.maanmittauslaitos.fi/en/rajapinnat/api-avaimen-ohje) |
+| [National Land Survey (vector)](https://www.maanmittauslaitos.fi/en/maps-and-spatial-data/datasets-and-interfaces/map-interface-services/map-image-service-wms-wmts-2) | Finland | Background map | Free key, open data license. | [See the styles](https://asiointi.maanmittauslaitos.fi/karttapaikka/?lang=en) | [Get one](https://www.maanmittauslaitos.fi/en/rajapinnat/api-avaimen-ohje) |
+| [HSL background map](https://digitransit.fi/en/developers/apis/4-map-api/background-map/) | Helsinki | Finnish, Swedish | Free with registration. CC BY 4.0, may be rate limited. | [See the styles](https://digitransit.fi/en/developers/apis/4-map-api/background-map/) | [Get one](https://portal-api.digitransit.fi/) |
+
+## Live demo
+
+The [demo page](https://felixrohrbach.github.io/project-basemaps/) shows every style on a map you can move and zoom.
+To run it locally, serve this folder with `python -m http.server 8000` or `npx http-server -p 8000` and open http://localhost:8000.
+Do not open `index.html` as a file: some providers refuse requests without a Referer.
+
+### API keys in the demo
 
 Pick a provider marked "needs key", follow the link to get a key, paste it and press "Save and reload".
 The key is stored in your browser only (local storage). It is never written to this repository or to the page address.
 On a public host, restrict each key to your page's address where the provider allows it.
 
-## Providers
+## Update the snippets
 
-### Global
+```
+node tools/previews.mjs
+```
 
-| Provider | Styles in the demo | Free use | Key |
-|---|---|---|---|
-| [OpenFreeMap](https://openfreemap.org/) | Liberty, Bright, Positron, Dark, Fiord | No request limits, commercial use allowed, no SLA. | not needed |
-| [VersaTiles](https://docs.versatiles.org/guides/use_tiles_versatiles_org.html) | Colorful | Free public demo server without guarantees. | not needed |
-| [Maptoolkit](https://www.maptoolkit.org/) | Winter, Summer, Light, Hiking, Cycling, Dark, Street | Free for non-commercial and small business use. Logo and credit required. No print. | not needed |
-| [CyclOSM](https://www.cyclosm.org/) | CyclOSM | Donation funded. Check the usage policy before real use. | not needed |
-| [OpenTopoMap](https://opentopomap.org/about#faq) | Topographic | Free. Check the usage notes. | not needed |
-| [OSM standard tiles](https://operations.osmfoundation.org/policies/tiles/) | Standard | Light use only. Needs a Referer (serve the page over http). No bulk or offline use. | not needed |
-| [ArcGIS Location Platform](https://location.arcgis.com/pricing/) | Navigation, Outdoor, Streets, OSM standard | 2 million basemap tiles or 1,000 sessions a month. | [get one](https://location.arcgis.com/) |
-| [CARTO](https://github.com/cartodb/basemap-styles) | Voyager, Positron, Dark Matter | 5 million tiles a month non-commercial, 1 million commercial. | [get one](https://carto.com/basemaps/apikey/) |
-| [Mapbox](https://www.mapbox.com/pricing) | streets-v12, outdoors-v12, light-v11, dark-v11 | 750,000 raster tiles a month. | [get one](https://account.mapbox.com/access-tokens/) |
-| [Stadia Maps](https://stadiamaps.com/pricing) | alidade_smooth, alidade_smooth_dark, outdoors, osm_bright | 200,000 credits a month, non-commercial only. | [get one](https://client.stadiamaps.com/) |
-| [Thunderforest](https://www.thunderforest.com/pricing/) | OpenCycleMap, Outdoors, Landscape, Transport, Atlas | 150,000 tiles a month. | [get one](https://manage.thunderforest.com/) |
-| [Geoapify](https://www.geoapify.com/free-maps-api/) | osm-bright, positron, dark-matter, osm-carto | 3,000 credits a day. Commercial use allowed with attribution. | [get one](https://myprojects.geoapify.com/) |
-| [MapTiler](https://www.maptiler.com/cloud/pricing/) | streets-v2, outdoor-v2, topo-v2, winter-v2 | 5,000 sessions and 100,000 requests a month, non-commercial. Logo required. | [get one](https://cloud.maptiler.com/account/keys/) |
-| [Jawg](https://www.jawg.io/en/pricing/) | Streets, Terrain, Sunny, Dark | 25,000 map views a month, non-commercial. | [get one](https://www.jawg.io/lab/) |
-| [Tracestrack](https://www.tracestrack.com/) | Topo | 100,000 credits, non-commercial, raster only. | [get one](https://console.tracestrack.com/) |
-| [Protomaps API](https://protomaps.com/api) | light, dark, grayscale | Free for non-commercial use (soft limit about 1 million tiles a month). | [get one](https://protomaps.com/api) |
-| [Google Maps Platform](https://developers.google.com/maps/documentation/tile/overview) | Roadmap | 100,000 2D tiles a month. Needs a billing account. | [get one](https://console.cloud.google.com/google/maps-apis/credentials) |
-
-### Finland
-
-| Provider | Styles in the demo | Free use | Key |
-|---|---|---|---|
-| [National Land Survey (WMTS)](https://www.maanmittauslaitos.fi/en/maps-and-spatial-data/datasets-and-interfaces/map-interface-services/map-image-service-wms-wmts-1) | Topographic, Background, Plain | Free key. Meant for testing and small-scale use. | [get one](https://www.maanmittauslaitos.fi/en/rajapinnat/api-avaimen-ohje) |
-| [National Land Survey (vector)](https://www.maanmittauslaitos.fi/en/maps-and-spatial-data/datasets-and-interfaces/map-interface-services/map-image-service-wms-wmts-2) | Background map | Free key, open data license. | [get one](https://www.maanmittauslaitos.fi/en/rajapinnat/api-avaimen-ohje) |
-| [Kapsi map tiles](https://kartat.kapsi.fi/) | Basic map, Background map | No key. Credit the National Land Survey, dataset and date. No availability guarantee. | not needed |
-| [MapAnt](https://www.mapant.fi/about.php) | Orienteering map | Free with attribution. Laser data from 2008 to 2016. | not needed |
-| [Traficom nautical charts](https://www.traficom.fi/en/transport-system/geoinformationsmaterial/interfaces) | Nautical chart series | CC BY 4.0. Not for navigation. | not needed |
-
-### Helsinki
-
-| Provider | Styles in the demo | Free use | Key |
-|---|---|---|---|
-| [City of Helsinki guide maps](https://www.hel.fi/en/decision-making/information-on-helsinki/maps-and-geospatial-data/make-better-use-of-geospatial-data/open-geographic-data) | Metropolitan area, Metropolitan, grayscale, Helsinki, Helsinki, grayscale | CC BY 4.0, no key. | not needed |
-| [HSL background map](https://digitransit.fi/en/developers/apis/4-map-api/background-map/) | Finnish, Swedish | Free with registration. CC BY 4.0, may be rate limited. | [get one](https://portal-api.digitransit.fi/) |
+This needs Node 22 or later and Chrome or Edge. Add provider ids, such as `osm kapsi`, to update only those.
+To add snippets for a service that needs a key, put the key in a local `.env` file, for example `KEY_THUNDERFOREST=...`.
+Git ignores that file. Check first that the provider's terms allow stored map images.
 
 ## Status and caveats
 
@@ -78,3 +210,4 @@ On a public host, restrict each key to your page's address where the provider al
 - Traficom charts cover the Finnish coast from zoom 5. Elsewhere the map stays empty.
 - Some allowances come from third-party comparisons or search excerpts. Check the linked terms before relying on them.
 - Mapbox requires its logo on real projects. This test page shows only the text credit for Mapbox.
+- The snippets were taken in December 2026. The maps in them belong to the credited providers and keep their licenses.
