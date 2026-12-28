@@ -12,6 +12,13 @@ and HSL or City of Helsinki maps for Helsinki.
 **No key needed:** [Global](#global) · [Finland](#finland) · [Helsinki](#helsinki)  
 **Free key needed:** [Services that need a key](#services-that-need-a-key)
 
+## How to use the addresses
+
+- **Raster tiles:** use the address as the tile URL in Leaflet, OpenLayers, MapLibre or QGIS. `{z}`, `{x}` and `{y}` are filled in by the map library.
+  `{r}` is Leaflet's placeholder for sharp screens: it becomes `@2x` or nothing. Remove it for other tools.
+- **Vector style:** use the address as the `style` in MapLibre GL JS. It contains the tile, font and icon addresses.
+- **WMS:** use the address and layer name in any WMS client, with `EPSG:3857` for web maps.
+
 ## Global
 
 ### OpenFreeMap
@@ -30,6 +37,14 @@ No request limits, commercial use allowed, no SLA. [Terms and docs](https://open
 </tr>
 </table>
 
+**Addresses** (vector style)
+
+- Liberty: `https://tiles.openfreemap.org/styles/liberty`
+- Bright: `https://tiles.openfreemap.org/styles/bright`
+- Positron: `https://tiles.openfreemap.org/styles/positron`
+- Dark: `https://tiles.openfreemap.org/styles/dark`
+- Fiord: `https://tiles.openfreemap.org/styles/fiord`
+
 <sub>OpenFreeMap &copy; OpenMapTiles &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors</sub>
 
 ### VersaTiles
@@ -41,6 +56,10 @@ Free public demo server without guarantees. [Terms and docs](https://docs.versat
 <td align="center"><a href="https://felixrohrbach.github.io/project-basemaps/#p=versatiles&amp;v=0&amp;at=13/60.1699/24.9384"><img src="previews/versatiles-colorful.webp" width="270" alt="VersaTiles, Colorful style, central Helsinki"></a><br>Colorful</td>
 </tr>
 </table>
+
+**Addresses** (vector style)
+
+- Colorful: `https://tiles.versatiles.org/assets/styles/colorful/style.json`
 
 <sub>&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors</sub>
 
@@ -64,6 +83,16 @@ Free for non-commercial and small business use. Logo and credit required. No pri
 </tr>
 </table>
 
+**Addresses** (vector style)
+
+- Winter: `https://styles.maptoolkit.org/winter.json`
+- Summer: `https://styles.maptoolkit.org/summer.json`
+- Light: `https://styles.maptoolkit.org/light.json`
+- Hiking: `https://styles.maptoolkit.org/hiking.json`
+- Cycling: `https://styles.maptoolkit.org/cycling.json`
+- Dark: `https://styles.maptoolkit.org/dark.json`
+- Street: `https://styles.maptoolkit.org/street.json`
+
 <sub>&copy; <a href="https://www.maptoolkit.org/">Maptoolkit</a> &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors</sub>
 
 ### CyclOSM
@@ -75,6 +104,10 @@ Donation funded. Check the usage policy before real use. [Terms and docs](https:
 <td align="center"><a href="https://felixrohrbach.github.io/project-basemaps/#p=cyclosm&amp;v=0&amp;at=13/60.1699/24.9384"><img src="previews/cyclosm-cyclosm.webp" width="270" alt="CyclOSM, CyclOSM style, central Helsinki"></a><br>CyclOSM</td>
 </tr>
 </table>
+
+**Addresses** (raster tiles)
+
+- CyclOSM: `https://a.tile-cyclosm.openstreetmap.fr/cyclosm/{z}/{x}/{y}.png` (up to zoom 19)
 
 <sub>CyclOSM &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors</sub>
 
@@ -88,6 +121,10 @@ Free. Check the usage notes. [Terms and docs](https://opentopomap.org/about#faq)
 </tr>
 </table>
 
+**Addresses** (raster tiles)
+
+- Topographic: `https://a.tile.opentopomap.org/{z}/{x}/{y}.png` (up to zoom 17)
+
 <sub>&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, SRTM | &copy; OpenTopoMap (CC-BY-SA)</sub>
 
 ### OSM standard tiles
@@ -99,6 +136,10 @@ Light use only. Needs a Referer (serve the page over http). No bulk or offline u
 <td align="center"><a href="https://felixrohrbach.github.io/project-basemaps/#p=osm&amp;v=0&amp;at=13/60.1699/24.9384"><img src="previews/osm-standard.webp" width="270" alt="OSM standard tiles, Standard style, central Helsinki"></a><br>Standard</td>
 </tr>
 </table>
+
+**Addresses** (raster tiles)
+
+- Standard: `https://tile.openstreetmap.org/{z}/{x}/{y}.png` (up to zoom 19)
 
 <sub>&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors</sub>
 
@@ -115,6 +156,11 @@ No key. Credit the National Land Survey, dataset and date. No availability guara
 </tr>
 </table>
 
+**Addresses** (WMS)
+
+- Basic map: `https://tiles.kartat.kapsi.fi/peruskartta`, layer `peruskartta`, format `image/jpeg`
+- Background map: `https://tiles.kartat.kapsi.fi/taustakartta`, layer `taustakartta`, format `image/jpeg` (from zoom 8)
+
 <sub>&copy; National Land Survey of Finland (CC BY 4.0), served by Kapsi</sub>
 
 ### MapAnt
@@ -127,6 +173,10 @@ Free with attribution. Laser data from 2008 to 2016. [Terms and docs](https://ww
 </tr>
 </table>
 
+**Addresses** (raster tiles)
+
+- Orienteering map: `https://wmts.mapant.fi/wmts_EPSG3857.php?z={z}&x={x}&y={y}` (up to zoom 17)
+
 <sub><a href="https://www.mapant.fi/">MapAnt</a>, data &copy; National Land Survey of Finland</sub>
 
 ### Traficom nautical charts
@@ -138,6 +188,10 @@ CC BY 4.0. Not for navigation. [Terms and docs](https://www.traficom.fi/en/trans
 <td align="center"><a href="https://felixrohrbach.github.io/project-basemaps/#p=traficom&amp;v=0&amp;at=13/60.1699/24.9384"><img src="previews/traficom-nautical-chart-series.webp" width="270" alt="Traficom nautical charts, Nautical chart series style, central Helsinki"></a><br>Nautical chart series</td>
 </tr>
 </table>
+
+**Addresses** (raster tiles)
+
+- Nautical chart series: `https://julkinen.traficom.fi/rasteripalvelu/wmts?service=wmts&request=GetTile&version=1.0.0&layer=Traficom:Merikarttasarjat%20public&style=default&format=image/png&TILEMATRIXSET=WGS84_Pseudo-Mercator&TileMatrix=WGS84_Pseudo-Mercator:{z}&TileRow={y}&TileCol={x}` (zoom 5 to 15)
 
 <sub>Source: Traficom (CC BY 4.0). Not for navigation.</sub>
 
@@ -157,6 +211,13 @@ CC BY 4.0, no key. [Terms and docs](https://www.hel.fi/en/decision-making/inform
 <td align="center"><a href="https://felixrohrbach.github.io/project-basemaps/#p=helsinki&amp;v=3&amp;at=13/60.1699/24.9384"><img src="previews/helsinki-helsinki-grayscale.webp" width="270" alt="City of Helsinki guide maps, Helsinki, grayscale style, central Helsinki"></a><br>Helsinki, grayscale</td>
 </tr>
 </table>
+
+**Addresses** (WMS)
+
+- Metropolitan area: `https://kartta.hel.fi/ws/geoserver/avoindata/wms`, layer `avoindata:Opaskartta_PKS`, format `image/png`
+- Metropolitan, grayscale: `https://kartta.hel.fi/ws/geoserver/avoindata/wms`, layer `avoindata:Opaskartta_PKS_harmaa`, format `image/png`
+- Helsinki: `https://kartta.hel.fi/ws/geoserver/avoindata/wms`, layer `avoindata:Opaskartta_Helsinki`, format `image/png`
+- Helsinki, grayscale: `https://kartta.hel.fi/ws/geoserver/avoindata/wms`, layer `avoindata:Opaskartta_Helsinki_harmaa`, format `image/png`
 
 <sub>Data and maps &copy; City of Helsinki (CC BY 4.0)</sub>
 
@@ -180,6 +241,127 @@ These have no snippet yet, because their maps only load with a key. "See the sty
 | [National Land Survey (WMTS)](https://www.maanmittauslaitos.fi/en/maps-and-spatial-data/datasets-and-interfaces/map-interface-services/map-image-service-wms-wmts-1) | Finland | Topographic, Background, Plain | Free key. Meant for testing and small-scale use. | [See the styles](https://asiointi.maanmittauslaitos.fi/karttapaikka/?lang=en) | [Get one](https://www.maanmittauslaitos.fi/en/rajapinnat/api-avaimen-ohje) |
 | [National Land Survey (vector)](https://www.maanmittauslaitos.fi/en/maps-and-spatial-data/datasets-and-interfaces/map-interface-services/map-image-service-wms-wmts-2) | Finland | Background map | Free key, open data license. | [See the styles](https://asiointi.maanmittauslaitos.fi/karttapaikka/?lang=en) | [Get one](https://www.maanmittauslaitos.fi/en/rajapinnat/api-avaimen-ohje) |
 | [HSL background map](https://digitransit.fi/en/developers/apis/4-map-api/background-map/) | Helsinki | Finnish, Swedish | Free with registration. CC BY 4.0, may be rate limited. | [See the styles](https://digitransit.fi/en/developers/apis/4-map-api/background-map/) | [Get one](https://portal-api.digitransit.fi/) |
+
+### Addresses with a key
+
+Replace `{key}` with your own key. These addresses have not been tested with a real key yet.
+
+#### ArcGIS Location Platform
+
+**Addresses** (vector style)
+
+- Navigation: `https://basemapstyles-api.arcgis.com/arcgis/rest/services/styles/v2/styles/arcgis/navigation?token={key}`
+- Outdoor: `https://basemapstyles-api.arcgis.com/arcgis/rest/services/styles/v2/styles/arcgis/outdoor?token={key}`
+- Streets: `https://basemapstyles-api.arcgis.com/arcgis/rest/services/styles/v2/styles/arcgis/streets?token={key}`
+- OSM standard: `https://basemapstyles-api.arcgis.com/arcgis/rest/services/styles/v2/styles/open/osm-style?token={key}`
+
+#### CARTO
+
+**Addresses** (raster tiles)
+
+- Voyager: `https://basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png?key={key}`
+- Positron: `https://basemaps.cartocdn.com/rastertiles/light_all/{z}/{x}/{y}{r}.png?key={key}`
+- Dark Matter: `https://basemaps.cartocdn.com/rastertiles/dark_all/{z}/{x}/{y}{r}.png?key={key}`
+
+#### Mapbox
+
+**Addresses** (raster tiles)
+
+- streets-v12: `https://api.mapbox.com/styles/v1/mapbox/streets-v12/tiles/256/{z}/{x}/{y}{r}?access_token={key}`
+- outdoors-v12: `https://api.mapbox.com/styles/v1/mapbox/outdoors-v12/tiles/256/{z}/{x}/{y}{r}?access_token={key}`
+- light-v11: `https://api.mapbox.com/styles/v1/mapbox/light-v11/tiles/256/{z}/{x}/{y}{r}?access_token={key}`
+- dark-v11: `https://api.mapbox.com/styles/v1/mapbox/dark-v11/tiles/256/{z}/{x}/{y}{r}?access_token={key}`
+
+#### Stadia Maps
+
+**Addresses** (vector style)
+
+- alidade_smooth: `https://tiles.stadiamaps.com/styles/alidade_smooth.json?api_key={key}`
+- alidade_smooth_dark: `https://tiles.stadiamaps.com/styles/alidade_smooth_dark.json?api_key={key}`
+- outdoors: `https://tiles.stadiamaps.com/styles/outdoors.json?api_key={key}`
+- osm_bright: `https://tiles.stadiamaps.com/styles/osm_bright.json?api_key={key}`
+
+The tile requests need the key too: add `api_key={key}` to every request to `stadiamaps.com`.
+
+#### Thunderforest
+
+**Addresses** (raster tiles)
+
+- OpenCycleMap: `https://tile.thunderforest.com/cycle/{z}/{x}/{y}{r}.png?apikey={key}`
+- Outdoors: `https://tile.thunderforest.com/outdoors/{z}/{x}/{y}{r}.png?apikey={key}`
+- Landscape: `https://tile.thunderforest.com/landscape/{z}/{x}/{y}{r}.png?apikey={key}`
+- Transport: `https://tile.thunderforest.com/transport/{z}/{x}/{y}{r}.png?apikey={key}`
+- Atlas: `https://tile.thunderforest.com/atlas/{z}/{x}/{y}{r}.png?apikey={key}`
+
+#### Geoapify
+
+**Addresses** (vector style)
+
+- osm-bright: `https://maps.geoapify.com/v1/styles/osm-bright/style.json?apiKey={key}`
+- positron: `https://maps.geoapify.com/v1/styles/positron/style.json?apiKey={key}`
+- dark-matter: `https://maps.geoapify.com/v1/styles/dark-matter/style.json?apiKey={key}`
+- osm-carto: `https://maps.geoapify.com/v1/styles/osm-carto/style.json?apiKey={key}`
+
+#### MapTiler
+
+**Addresses** (vector style)
+
+- streets-v2: `https://api.maptiler.com/maps/streets-v2/style.json?key={key}`
+- outdoor-v2: `https://api.maptiler.com/maps/outdoor-v2/style.json?key={key}`
+- topo-v2: `https://api.maptiler.com/maps/topo-v2/style.json?key={key}`
+- winter-v2: `https://api.maptiler.com/maps/winter-v2/style.json?key={key}`
+
+#### Jawg
+
+**Addresses** (raster tiles)
+
+- Streets: `https://tile.jawg.io/jawg-streets/{z}/{x}/{y}{r}.png?access-token={key}`
+- Terrain: `https://tile.jawg.io/jawg-terrain/{z}/{x}/{y}{r}.png?access-token={key}`
+- Sunny: `https://tile.jawg.io/jawg-sunny/{z}/{x}/{y}{r}.png?access-token={key}`
+- Dark: `https://tile.jawg.io/jawg-dark/{z}/{x}/{y}{r}.png?access-token={key}`
+
+#### Tracestrack
+
+**Addresses** (raster tiles)
+
+- Topo: `https://tile.tracestrack.com/topo__/{z}/{x}/{y}.png?key={key}` (up to zoom 19)
+
+#### Protomaps API
+
+**Addresses** (vector style)
+
+- light: `https://api.protomaps.com/styles/v5/light/en.json?key={key}`
+- dark: `https://api.protomaps.com/styles/v5/dark/en.json?key={key}`
+- grayscale: `https://api.protomaps.com/styles/v5/grayscale/en.json?key={key}`
+
+#### Google Maps Platform
+
+**Addresses** (raster tiles)
+
+- Roadmap: `https://tile.googleapis.com/v1/2dtiles/{z}/{x}/{y}?session={session}&key={key}` (get `{session}` first with a POST to `https://tile.googleapis.com/v1/createSession?key={key}`)
+
+#### National Land Survey (WMTS)
+
+**Addresses** (raster tiles)
+
+- Topographic: `https://avoin-karttakuva.maanmittauslaitos.fi/avoin/wmts/1.0.0/maastokartta/default/WGS84_Pseudo-Mercator/{z}/{y}/{x}.png?api-key={key}` (up to zoom 16)
+- Background: `https://avoin-karttakuva.maanmittauslaitos.fi/avoin/wmts/1.0.0/taustakartta/default/WGS84_Pseudo-Mercator/{z}/{y}/{x}.png?api-key={key}` (up to zoom 16)
+- Plain: `https://avoin-karttakuva.maanmittauslaitos.fi/avoin/wmts/1.0.0/selkokartta/default/WGS84_Pseudo-Mercator/{z}/{y}/{x}.png?api-key={key}` (up to zoom 16)
+
+#### National Land Survey (vector)
+
+**Addresses** (vector style)
+
+- Background map: `https://avoin-karttakuva.maanmittauslaitos.fi/vectortiles/stylejson/v20/taustakartta.json?TileMatrixSet=WGS84_Pseudo-Mercator&api-key={key}`
+
+The tile requests need the key too: add `api-key={key}` to every request to `maanmittauslaitos.fi`.
+
+#### HSL background map
+
+**Addresses** (raster tiles)
+
+- Finnish: `https://cdn.digitransit.fi/map/v3/hsl-map-256/{z}/{x}/{y}.png?digitransit-subscription-key={key}`
+- Swedish: `https://cdn.digitransit.fi/map/v3/hsl-map-sv-256/{z}/{x}/{y}.png?digitransit-subscription-key={key}`
 
 ## Live demo
 
