@@ -57,7 +57,7 @@ async function capture(p, i) {
     const css = "aside,header,.leaflet-control-zoom,.leaflet-control-scale{display:none!important}.leaflet-control-attribution{font-size:9px!important}";
     const key = p.key ? `localStorage.setItem(${JSON.stringify("basemapkey:" + p.key.id)}, ${JSON.stringify(keys[p.key.id])});` : "";
     await s("Page.addScriptToEvaluateOnNewDocument", { source: `${key}new MutationObserver((_, o) => { if (document.body) { o.disconnect(); document.head.append(Object.assign(document.createElement("style"), { textContent: ${JSON.stringify(css)} })); } }).observe(document, { childList: true, subtree: true });` });
-    await s("Page.navigate", { url: `${base}#p=${p.id}&v=${i}&at=${VIEW}` });
+    await s("Page.navigate", { url: `${base}#p=${p.id}&v=${i}&at=${p.preview || VIEW}` });
     let last = "", still = 0;
     for (let t = 0; t < 80 && still < 6; t++) { // wait until the tile count has not changed for 3 seconds
       await sleep(500);

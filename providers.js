@@ -17,6 +17,8 @@ const mml = (name, id) => raster(name, `https://avoin-karttakuva.maanmittauslait
 // Kapsi redirects its Web Mercator XYZ tiles to a proxy with an invalid certificate, so use its WMS instead.
 // Its background map has no data below zoom 8.
 const kapsi = (name, id, opts = {}) => wms(name, `https://tiles.kartat.kapsi.fi/${id}`, id, { format: "image/jpeg", bounds: [[59.3, 19], [70.2, 31.7]], ...opts });
+// Esri's classic raster basemaps. maxZoom is set where the tiles over Finland end early.
+const esri = (name, id, opts) => raster(name, `https://server.arcgisonline.com/ArcGIS/rest/services/${id}/MapServer/tile/{z}/{y}/{x}`, opts);
 const HELWMS = "https://kartta.hel.fi/ws/geoserver/avoindata/wms";
 
 const PROVIDERS = [
@@ -45,6 +47,30 @@ const PROVIDERS = [
     terms: "Light use only. Needs a Referer (serve the page over http). No bulk or offline use.", docs: "https://operations.osmfoundation.org/policies/tiles/",
     attribution: OSM,
     variants: [raster("Standard", "https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxNativeZoom: 19 })] },
+  { id: "osmfr", scope: "Global", name: "OpenStreetMap France",
+    terms: "Donation funded. Check the usage policy before real use.", docs: "https://www.openstreetmap.fr/fonds-de-carte/",
+    attribution: OSM + ', tiles by <a href="https://www.hotosm.org/">Humanitarian OpenStreetMap Team</a> and <a href="https://openstreetmap.fr/">OpenStreetMap France</a>',
+    variants: [raster("Humanitarian (HOT)", "https://a.tile.openstreetmap.fr/hot/{z}/{x}/{y}.png", { maxNativeZoom: 19 }),
+               raster("French style", "https://a.tile.openstreetmap.fr/osmfr/{z}/{x}/{y}.png")] },
+  { id: "osmde", scope: "Global", name: "OpenStreetMap Germany",
+    terms: "Donation funded. Commercial and high-traffic use restricted.", docs: "https://www.openstreetmap.de/germanstyle.html",
+    attribution: OSM,
+    variants: [raster("German style", "https://tile.openstreetmap.de/{z}/{x}/{y}.png", { maxNativeZoom: 18 })] },
+  { id: "opnvkarte", scope: "Global", name: "ÖPNVKarte",
+    terms: "Public transport map. Donation funded, tiles CC BY-SA 2.0. Data is not updated regularly.", docs: "https://wiki.openstreetmap.org/wiki/%C3%96pnvkarte",
+    attribution: 'Map <a href="https://memomaps.de/">memomaps.de</a> (<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>), data ' + OSM,
+    variants: [raster("Public transport", "https://tileserver.memomaps.de/tilegen/{z}/{x}/{y}.png", { maxNativeZoom: 18 })] },
+  { id: "esri", scope: "Global", name: "Esri classic raster tiles",
+    terms: "No key. Most styles have not been updated since 2021. Check Esri's terms before real use.", docs: "https://www.esri.com/arcgis-blog/products/arcgis-online/announcements/reminder-raster-basemaps-moved-to-mature-support",
+    attribution: 'Tiles &copy; <a href="https://www.esri.com/">Esri</a> and its data providers',
+    variants: [esri("Topographic", "World_Topo_Map", { maxNativeZoom: 19 }), esri("Streets", "World_Street_Map", { maxNativeZoom: 17 }),
+               esri("Light Gray Canvas", "Canvas/World_Light_Gray_Base", { maxNativeZoom: 16 }), esri("Dark Gray Canvas", "Canvas/World_Dark_Gray_Base", { maxNativeZoom: 16 }),
+               esri("Ocean (to zoom 10)", "Ocean/World_Ocean_Base", { maxZoom: 10 }), esri("National Geographic (to zoom 12)", "NatGeo_World_Map", { maxZoom: 12 }),
+               esri("Shaded relief (to zoom 13)", "World_Shaded_Relief", { maxZoom: 13 }), esri("Physical (to zoom 8)", "World_Physical_Map", { maxZoom: 8 })] },
+  { id: "unclear", scope: "Global", name: "UN Clear Map",
+    terms: "Overview map to zoom 6. Made for United Nations use, so check the map permissions first.", docs: "https://www.un.org/geospatial/mapsgeo/webservices",
+    attribution: 'Produced by <a href="https://www.un.org/geospatial/">United Nations Geospatial</a>',
+    variants: [raster("Clear Map (to zoom 6)", "https://geoservices.un.org/arcgis/rest/services/ClearMap_WebTopo/MapServer/tile/{z}/{y}/{x}", { maxZoom: 6 })] },
 
   // ---------------- Global, key ----------------
   { id: "arcgis", scope: "Global", name: "ArcGIS Location Platform",
@@ -128,6 +154,10 @@ const PROVIDERS = [
     terms: "CC BY 4.0. Not for navigation.", docs: "https://www.traficom.fi/en/transport-system/geoinformationsmaterial/interfaces",
     attribution: 'Source: Traficom (CC BY 4.0). Not for navigation.',
     variants: [raster("Nautical chart series", "https://julkinen.traficom.fi/rasteripalvelu/wmts?service=wmts&request=GetTile&version=1.0.0&layer=Traficom:Merikarttasarjat%20public&style=default&format=image/png&TILEMATRIXSET=WGS84_Pseudo-Mercator&TileMatrix=WGS84_Pseudo-Mercator:{z}&TileRow={y}&TileCol={x}", { minZoom: 5, maxNativeZoom: 15, bounds: [[59.68, 19.13], [65.84, 30.38]] })] },
+  { id: "turku", scope: "Finland", name: "City of Turku map", preview: "13/60.4518/22.2666",
+    terms: "No key. Turku region only: press Turku to see it. License not confirmed, ask the city before real use.", docs: "https://www.turku.fi/turku-tieto/kartat-ja-paikkatieto",
+    attribution: '&copy; City of Turku',
+    variants: [wms("Topographic map", "https://turku.asiointi.fi/TeklaOGCWeb/WMS.ashx", "Maastokartta", { minZoom: 10, bounds: [[60.1, 21.3], [60.85, 23.3]] })] },
 
   // ---------------- Helsinki ----------------
   { id: "helsinki", scope: "Helsinki", name: "City of Helsinki guide maps",

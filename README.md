@@ -1,8 +1,10 @@
 # Basemap index
 
 An index of free and free-tier basemaps (global, Finland, Helsinki) for use in projects.
-Every style that works without an API key has a map snippet. All snippets show the same place, central Helsinki at zoom 13.
+Most styles that work without an API key have a map snippet. All snippets show the same place, central Helsinki at zoom 13.
 Click a snippet to open that style in the [live demo](https://felixrohrbach.github.io/project-basemaps/).
+
+**Live tester:** https://felixrohrbach.github.io/project-basemaps/ (nothing to install, [how to use it](#live-tester))
 
 Aerial and satellite layers are left out on purpose.
 
@@ -143,6 +145,74 @@ Light use only. Needs a Referer (serve the page over http). No bulk or offline u
 
 <sub>&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors</sub>
 
+### OpenStreetMap France
+
+Donation funded. Check the usage policy before real use. [Terms and docs](https://www.openstreetmap.fr/fonds-de-carte/)
+
+Open in the live tester: [Humanitarian (HOT)](https://felixrohrbach.github.io/project-basemaps/#p=osmfr&v=0&at=13/60.1699/24.9384) · [French style](https://felixrohrbach.github.io/project-basemaps/#p=osmfr&v=1&at=13/60.1699/24.9384)
+
+**Addresses** (raster tiles)
+
+- Humanitarian (HOT): `https://a.tile.openstreetmap.fr/hot/{z}/{x}/{y}.png` (up to zoom 19)
+- French style: `https://a.tile.openstreetmap.fr/osmfr/{z}/{x}/{y}.png` (up to zoom 20)
+
+<sub>&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, tiles by <a href="https://www.hotosm.org/">Humanitarian OpenStreetMap Team</a> and <a href="https://openstreetmap.fr/">OpenStreetMap France</a></sub>
+
+### OpenStreetMap Germany
+
+Donation funded. Commercial and high-traffic use restricted. [Terms and docs](https://www.openstreetmap.de/germanstyle.html)
+
+Open in the live tester: [German style](https://felixrohrbach.github.io/project-basemaps/#p=osmde&v=0&at=13/60.1699/24.9384)
+
+**Addresses** (raster tiles)
+
+- German style: `https://tile.openstreetmap.de/{z}/{x}/{y}.png` (up to zoom 18)
+
+<sub>&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors</sub>
+
+### ÖPNVKarte
+
+Public transport map. Donation funded, tiles CC BY-SA 2.0. Data is not updated regularly. [Terms and docs](https://wiki.openstreetmap.org/wiki/%C3%96pnvkarte)
+
+Open in the live tester: [Public transport](https://felixrohrbach.github.io/project-basemaps/#p=opnvkarte&v=0&at=13/60.1699/24.9384)
+
+**Addresses** (raster tiles)
+
+- Public transport: `https://tileserver.memomaps.de/tilegen/{z}/{x}/{y}.png` (up to zoom 18)
+
+<sub>Map <a href="https://memomaps.de/">memomaps.de</a> (CC BY-SA 2.0), data &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors</sub>
+
+### Esri classic raster tiles
+
+Most styles have not been updated since 2021. Check Esri's terms before real use. [Terms and docs](https://www.esri.com/arcgis-blog/products/arcgis-online/announcements/reminder-raster-basemaps-moved-to-mature-support)
+
+Open in the live tester: [Topographic](https://felixrohrbach.github.io/project-basemaps/#p=esri&v=0&at=13/60.1699/24.9384) · [Streets](https://felixrohrbach.github.io/project-basemaps/#p=esri&v=1&at=13/60.1699/24.9384) · [Light Gray Canvas](https://felixrohrbach.github.io/project-basemaps/#p=esri&v=2&at=13/60.1699/24.9384) · [Dark Gray Canvas](https://felixrohrbach.github.io/project-basemaps/#p=esri&v=3&at=13/60.1699/24.9384) · [Ocean](https://felixrohrbach.github.io/project-basemaps/#p=esri&v=4&at=13/60.1699/24.9384) · [National Geographic](https://felixrohrbach.github.io/project-basemaps/#p=esri&v=5&at=13/60.1699/24.9384) · [Shaded relief](https://felixrohrbach.github.io/project-basemaps/#p=esri&v=6&at=13/60.1699/24.9384) · [Physical](https://felixrohrbach.github.io/project-basemaps/#p=esri&v=7&at=13/60.1699/24.9384)
+
+**Addresses** (raster tiles, with the deepest zoom used here)
+
+- Topographic: `https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}` (up to zoom 19)
+- Streets: `https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}` (up to zoom 17)
+- Light Gray Canvas: `https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}` (up to zoom 16)
+- Dark Gray Canvas: `https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}` (up to zoom 16)
+- Ocean: `https://server.arcgisonline.com/ArcGIS/rest/services/Ocean/World_Ocean_Base/MapServer/tile/{z}/{y}/{x}` (up to zoom 10)
+- National Geographic: `https://server.arcgisonline.com/ArcGIS/rest/services/NatGeo_World_Map/MapServer/tile/{z}/{y}/{x}` (up to zoom 12)
+- Shaded relief: `https://server.arcgisonline.com/ArcGIS/rest/services/World_Shaded_Relief/MapServer/tile/{z}/{y}/{x}` (up to zoom 13)
+- Physical: `https://server.arcgisonline.com/ArcGIS/rest/services/World_Physical_Map/MapServer/tile/{z}/{y}/{x}` (up to zoom 8)
+
+<sub>Tiles &copy; <a href="https://www.esri.com/">Esri</a> and its data providers</sub>
+
+### UN Clear Map
+
+Overview map. Made for United Nations use, so check the map permissions first. [Terms and docs](https://www.un.org/geospatial/mapsgeo/webservices)
+
+Open in the live tester: [Clear Map](https://felixrohrbach.github.io/project-basemaps/#p=unclear&v=0&at=6/60.1699/24.9384)
+
+**Addresses** (raster tiles)
+
+- Clear Map: `https://geoservices.un.org/arcgis/rest/services/ClearMap_WebTopo/MapServer/tile/{z}/{y}/{x}` (up to zoom 6)
+
+<sub>Produced by <a href="https://www.un.org/geospatial/">United Nations Geospatial</a></sub>
+
 ## Finland
 
 ### Kapsi map tiles
@@ -194,6 +264,18 @@ CC BY 4.0. Not for navigation. [Terms and docs](https://www.traficom.fi/en/trans
 - Nautical chart series: `https://julkinen.traficom.fi/rasteripalvelu/wmts?service=wmts&request=GetTile&version=1.0.0&layer=Traficom:Merikarttasarjat%20public&style=default&format=image/png&TILEMATRIXSET=WGS84_Pseudo-Mercator&TileMatrix=WGS84_Pseudo-Mercator:{z}&TileRow={y}&TileCol={x}` (zoom 5 to 15)
 
 <sub>Source: Traficom (CC BY 4.0). Not for navigation.</sub>
+
+### City of Turku map
+
+Turku region only. License not confirmed, ask the city before real use. [Terms and docs](https://www.turku.fi/turku-tieto/kartat-ja-paikkatieto)
+
+Open in the live tester: [Topographic map](https://felixrohrbach.github.io/project-basemaps/#p=turku&v=0&at=13/60.4518/22.2666)
+
+**Addresses** (WMS)
+
+- Topographic map: `https://turku.asiointi.fi/TeklaOGCWeb/WMS.ashx`, layer `Maastokartta`, format `image/png`
+
+<sub>&copy; City of Turku</sub>
 
 ## Helsinki
 
@@ -363,13 +445,24 @@ The tile requests need the key too: add `api-key={key}` to every request to `maa
 - Finnish: `https://cdn.digitransit.fi/map/v3/hsl-map-256/{z}/{x}/{y}.png?digitransit-subscription-key={key}`
 - Swedish: `https://cdn.digitransit.fi/map/v3/hsl-map-sv-256/{z}/{x}/{y}.png?digitransit-subscription-key={key}`
 
-## Live demo
+## Live tester
 
-The [demo page](https://felixrohrbach.github.io/project-basemaps/) shows every style on a map you can move and zoom.
-To run it locally, serve this folder with `python -m http.server 8000` or `npx http-server -p 8000` and open http://localhost:8000.
+Open **https://felixrohrbach.github.io/project-basemaps/** in any modern browser, on a computer or a phone. There is nothing to install.
+
+1. Pick a provider from the list.
+2. Choose a style from the menu above the map.
+3. Move and zoom the map, or jump to Helsinki, Turku, Rovaniemi or Europe with the buttons.
+
+The page address updates as you go, so you can copy it to share or bookmark the same provider, style and place.
+For example, [OpenTopoMap over Rovaniemi](https://felixrohrbach.github.io/project-basemaps/#p=opentopomap&v=0&at=10/66.5000/25.7300).
+
+### Run it locally
+
+You only need this to change the code or test without the live page.
+Serve this folder with `python -m http.server 8000` or `npx http-server -p 8000` and open http://localhost:8000.
 Do not open `index.html` as a file: some providers refuse requests without a Referer.
 
-### API keys in the demo
+### API keys in the tester
 
 Pick a provider marked "needs key", follow the link to get a key, paste it and press "Save and reload".
 The key is stored in your browser only (local storage). It is never written to this repository or to the page address.
@@ -387,7 +480,7 @@ Git ignores that file. Check first that the provider's terms allow stored map im
 
 ## Status and caveats
 
-- All providers without a key were tested with real tiles around Helsinki on 2026-12-14. Providers that need a key have not been tested with a real key yet.
+- All providers without a key were tested with real tiles on 2026-12-14, or on 2027-01-01 for OpenStreetMap France, OpenStreetMap Germany, ÖPNVKarte, Esri classic, UN Clear Map and City of Turku. Those six were checked with single sample tiles and have no snippets yet. Providers that need a key have not been tested with a real key yet.
 - Kapsi is loaded over WMS. Its Web Mercator XYZ tiles redirect to `kapsi-tiles.y2k.fi`, whose certificate did not match on 2026-12-14, so browsers reject them. Its background map has no data below zoom 8, so the demo does not zoom out further.
 - Traficom charts cover the Finnish coast from zoom 5. Elsewhere the map stays empty.
 - Some allowances come from third-party comparisons or search excerpts. Check the linked terms before relying on them.
